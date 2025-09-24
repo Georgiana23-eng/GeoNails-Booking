@@ -1,0 +1,101 @@
+/* === General page layout === */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* === Card container (used for form & confirmation & bookings) === */
+.confirm-box, form {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 400px;
+  margin-top: 60px;
+  text-align: center;
+}
+
+/* === Headings === */
+h2 {
+  margin-bottom: 20px;
+  color: #4CAF50;
+  font-size: 22px;
+  text-align: center;
+}
+
+/* === Input fields === */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="time"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+div {
+  width: auto;  
+  text-align: center;
+}
+
+/* === Submit button === */
+button, .confirm-box a {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+}
+
+button:hover, .confirm-box a:hover {
+  background-color: #45a049;
+  font-size: auto;
+}
+
+
+/* === Booking table === */
+table {
+  width: auto;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: auto;
+}
+
+.booking-table th, 
+.booking-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.booking-table th {
+  background-color: #af784c;
+  color: white;
+  font-size: 15px;
+}
+
+.booking-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.booking-table tr:hover {
+  background-color: #f1f1f1;
+}
